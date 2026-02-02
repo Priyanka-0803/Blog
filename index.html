@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Easy guide: Why biotech students should learn coding" />
+    <title>Why Biotech Students Need Coding?</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet" />
+
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background: #f8f9fa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(to right, #0b7285, #1e3a8a);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 2.8em;
+            margin: 0 0 10px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-flex {
+            display: flex;
+            align-items: stretch;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+            margin-bottom: 50px;
+            overflow: hidden;
+        }
+
+        .section-flex.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .section-flex .image-side {
+            flex: 0 0 45%;
+            background: #f0f9fb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px;                      /* small padding → less "zoomed" feel */
+            box-sizing: border-box;
+        }
+
+        .section-flex .image-side img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;                 /* fills space without gaps */
+            object-position: center;           /* centers content → less aggressive crop */
+            display: block;
+        }
+
+        .section-flex .text-side {
+            flex: 1;
+            padding: 40px 35px;
+        }
+
+        h2 {
+            color: #0b7285;
+            font-family: 'Roboto', sans-serif;
+            border-bottom: 4px solid #0b7285;
+            padding-bottom: 12px;
+            margin: 0 0 25px;
+            font-size: 2.1em;
+        }
+
+        .highlight {
+            background: #e0f7fa;
+            padding: 20px 25px;
+            border-left: 6px solid #0b7285;
+            margin: 25px 0;
+            border-radius: 0 12px 12px 0;
+            font-style: italic;
+        }
+
+        .toc {
+            background: #f0f4f8;
+            padding: 25px;
+            border-radius: 16px;
+            margin-bottom: 50px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .toc h3 {
+            margin-top: 0;
+            color: #0b7285;
+        }
+
+        .toc ul {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0 0;
+        }
+
+        .toc a {
+            color: #0b7285;
+            text-decoration: none;
+            display: block;
+            padding: 10px 0;
+            transition: color 0.2s;
+        }
+
+        .toc a:hover {
+            color: #084c5e;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .section-flex {
+                flex-direction: column;
+            }
+
+            .section-flex .image-side {
+                flex: 0 0 auto;
+                height: 380px;                     /* taller → less zoom/crop on mobile */
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 10px;
+            }
+
+            .section-flex .image-side img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center;
+            }
+
+            .text-side {
+                padding: 30px 20px;
+            }
+
+            header h1 {
+                font-size: 2.2em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Why Biotech Students Need Coding?</h1>
+    </header>
+
+    <div class="container">
+
+        <div class="toc">
+            <h3>Content</h3>
+            <ul>
+                <li><a href="#intro">Intro – Why coding matters</a></li>
+                <li><a href="#data">1. Huge Data in Biotech</a></li>
+                <li><a href="#bioinfo">2. Bioinformatics Basics</a></li>
+                <li><a href="#ai">3. AI is Changing Biotech</a></li>
+                <li><a href="#single">4. Single-Cell & Spatial Tech</a></li>
+                <li><a href="#synthetic">5. Designing Life</a></li>
+                <li><a href="#jobs">6. Jobs & Money in 2026</a></li>
+                <li><a href="#auto">7. Automate Your Lab Work</a></li>
+                <li><a href="#tools">8. Easy Tools to Start Today (Beginner Friendly)</a></li>
+            </ul>
+        </div>
+
+        <section id="intro">
+            <h2>Intro – Why coding matters</h2>
+            <p>Biotech is now full of big data, AI and robots. If you know a little coding <b>(especially Python)</b>, you
+                can do amazing things and get better jobs.Coding is a game-changer for biotech students like
+                you—it's not just a skill, it's your ticket to turning raw lab data into real discoveries and
+                landing top jobs.
+                <b> Why Coding Matters</b>
+                Imagine spending weeks manually analyzing DNA sequences from your biotech lab—coding lets you do it
+                in minutes, spotting patterns that could lead to new drugs. In India’s booming biotech
+                Python skills make you stand out, blending your pharma studies with software to
+                predict protein folds or automate experiments. Without it, you're stuck in slow manual work; with
+                it, you're future-proofed for 2026's data explosion
+            </p>
+            <p class="highlight">Simple fact: Companies pay 20–50% more if you know coding + biology. Start small —
+                it's easier than you think!</p>
+        </section>
+        <section id="video">
+    <h2>Watch: Importance of Coding for Biologists</h2>
+
+    <iframe
+        src="https://www.youtube.com/embed/Z0n1kwsFYlM"
+        title="Importance of Coding for Biologists"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+        style="
+            width: 100%;
+            height: 450px;
+            border: none;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        ">
+    </iframe>
+</section>
+
+
+        <section id="data">
+            <div class="section-flex">
+                <div class="text-side">
+                    <h2>1. Huge Data in Biotech</h2>
+
+                    <p>
+                        Modern biotech experiments generate <strong>massive amounts of data</strong>—often terabytes
+                        from a
+                        single experiment. Coding helps you read, clean, analyze, and extract meaningful insights from
+                        this
+                        data efficiently.
+                    </p>
+
+                    <p>
+                        For example, <b>next-generation sequencing (NGS)</b> can produce hundreds of gigabytes in one
+                        run.
+                        Handling files like <b>FASTQ, BAM, and VCF</b> manually in Excel is impossible—<b>but Python and R</b> handle
+                        them
+                        smoothly with ease.
+                    </p>
+
+                    <p>
+                        During <b>COVID-19</b>, researchers processed petabytes of genomic data using code to track variants
+                        and
+                        accelerate vaccine development. This shift proves that biotech today is as much about data
+                        science as
+                        it is about lab work.
+                    </p>
+
+                </div>
+
+                <div class="image-side">
+                    <img src="https://miro.medium.com/0*QxsWlMTDGmTebavF.jpg"
+                        alt="Exponential growth of DNA sequencing data and decreasing costs over time" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+
+        <section id="bioinfo">
+            <div class="section-flex reverse">
+                <div class="text-side">
+                    <h2>2. Bioinformatics – The Basics</h2>
+                    <p>Bioinformatics is basically using code + computers to make sense of biological data —
+                        especially huge piles of DNA, RNA, protein sequences, and more. It's the bridge between
+                        wet-lab biology and dry-lab data crunching. Without it, we'd be lost in terabytes of raw
+                        sequencing output.
+                        <b>Think of it like this:</b>
+                        Sequencers spit out billions of short DNA reads → bioinformatics turns that chaos into
+                        meaningful info like 
+                        <b>"which gene is mutated?" or "how similar is this virus to others?".</b>
+                        
+                        <br><b>Key tools people use:</b>
+
+                        <b>BLAST (Basic Local Alignment Search Tool)</b>  the Google of biology. You throw in a sequence,
+                        it finds similar ones in massive databases.
+                        <b>Alignment programs (like Bowtie, BWA, STAR)
+                        Variant callers (GATK, FreeBayes)
+                        Assembly tools (SPAdes, Trinity)</b>
+                        …and tons more, but you run them via scripts (Bash, Python, R) to automate everything.
+                    </p>
+                </div>
+                <div class="image-side">
+                    <img src="https://bunny-wp-pullzone-3xue3q6yzy.b-cdn.net/wp-content/uploads/2024/10/Bioinformatics-vs-computational-biology.jpg?width=1365.jpg"
+                        alt="Bioinformatics workflow diagram from raw data to insights" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="ai">
+            <div class="section-flex">
+                <div class="text-side">
+                    <h2>3. AI is Changing Biotech Fast</h2>
+                    <p>
+                        AI is revolutionizing biotechnology at breakneck speed, turning science fiction into lab reality
+                        and opening doors for students like you to jump in without a PhD. Tools like 
+                        <b>DeepMind's</b>
+                        AlphaFold3 now predict protein 3D structures with over 90% accuracy in minutes—what took
+                        experimental teams years and millions before—unlocking drug targets for diseases like
+                        Alzheimer's or antibiotic-resistant infections by revealing how proteins fold and interact.
+                        Beyond prediction, generative AI designs novel enzymes <b>(e.g., for plastic breakdown)</b> and
+                        small-molecule drugs; models like 
+                        <b>RoseTTAFold and DiffDock</b>
+                        simulate entire binding sites,
+                        slashing R&D timelines from 10+ years to months, as seen in 2025's AI-accelerated insulin
+                        variants hitting clinical trials.
+                    </p>
+                    <p>In drug discovery, AI scans vast chemical libraries to suggest candidates—Insilico Medicine's AI
+                        found a fibrosis drug in 18 months vs. the usual 5 years—while in personalized medicine, it
+                        analyzes your genomic data to predict cancer risks or tailor therapies, like spotting BRCA
+                        mutations with 95% precision. For biotech labs, AI powers image analysis <b>(e.g., spotting cells
+                        in microscopy via YOLO models)</b> and predicts gene edits' off-target effects in CRISPR workflows,
+                        tying directly to your genetic engineering studies.
+                    </p>
+                    </p>
+                </div>
+                <div class="image-side">
+                    <img src="https://media.licdn.com/dms/image/v2/D4E12AQHM7nOyUwHpGA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1721188087020?e=1770854400&v=beta&t=OROH0rUh-uRWSO_xbj1asQPFHfqYKzJVdhgiOAJDFSM"
+                        alt="AlphaFold 3D protein structure prediction example" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="single">
+            <div class="section-flex reverse">
+                <div class="text-side">
+                    <h2>4. Single-Cell & Spatial Tech</h2>
+                    <p>See what each cell does in a tissue. Very cool for cancer research.Single-cell and spatial tech
+                        lets
+                        you zoom into what each cell does in a tissue—super cool for cancer research, where tumors
+                        aren't
+                        uniform but packed with different cell types driving growth or drug resistance.
+
+                        Old methods average thousands of cells, hiding rare bad actors like cancer stem cells;
+                        single-cell
+                        RNA-seq <b>(scRNA-seq)</b> checks gene activity in 10,000+ cells at once, spotting hidden subtypes in
+                        breast or colorectal cancers that guide better treatments.
+
+                        Spatial tools <b>(like 10x Visium)</b> add location—see where cancer invades or why immune cells ignore
+                        it
+                        in brain tumors.
+                    </p>
+                </div>
+                <div class="image-side">
+                    <img src="https://news.cnrs.fr/sites/default/files/styles/visuel_principal/public/assets/images/1_shutterstock_1268282608_vp.jpg?itok=SRRP7y3O"
+                        alt="Spatial transcriptomics visualization with gene expression in tissue" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="synthetic">
+            <div class="section-flex">
+                <div class="text-side">
+                    <h2>5. Synthetic Biology – Design Life</h2>
+                    <p>Make new bacteria or cells that do useful jobs like make medicine or clean pollution.Synthetic
+                        biology
+                        lets us design life like software—engineering bacteria or cells to do amazing jobs, like
+                        producing
+                        medicines <b>(insulin from E. coli)</b>or cleaning pollution <b>(microbes eating plastics or oil spills).</b>
+
+                        Using CRISPR, you cut-and-paste DNA precisely; code designs the genetic 
+                        <b>"parts"</b> (promoters,
+                        genes,
+                        terminators) via tools like Benchling or SnapGene scripts.
+
+                        <br><b>Example:</b> Program yeast to make cancer drugs—Python's Biopython optimizes sequences and
+                        simulates
+                        circuits.
+                    </p>
+                </div>
+                <div class="image-side">
+                    <img src="https://www.ai2.upv.es/wp-content/uploads/2019/10/synbiocontrol.jpg"
+                        alt="Synthetic biology design-build-test-learn cycle diagram" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="jobs">
+            <div class="section-flex reverse">
+                <div class="text-side">
+                    <h2>6. Jobs in 2026 – Good Money!</h2>
+
+                    <p>
+                        Jobs in biotech and bioinformatics are exploding in 2026 India, with great pay for freshers like
+                        you armed
+                        with
+                        <strong>Python skills:</strong> average bioinformatics salary hits <strong>₹20
+                            lakhs/year</strong>,
+                        ranging from <strong>₹15–39 lakhs</strong> for most roles.
+                    </p>
+
+                    <h4><strong>Top Roles & Salaries:</strong></h4>
+                    <ul>
+                        <li><strong>Bioinformatics Analyst:</strong> ₹15–25 lakhs (analyze genomics data; hot for your
+                            studies)</li>
+                        <li><strong>Biologist:</strong> ₹18–30 lakhs (AI drug modeling)</li>
+                        <li><strong>Biotech Research Associate:</strong> ₹4–12 lakhs starting, up to ₹20 lakhs with
+                            experience</li>
+                        <li><strong>AI-Biotech Specialist:</strong> ₹25–40 lakhs (hybrid wet-lab + coding)</li>
+                    </ul>
+                </div>
+                <div class="image-side">
+                    <img src="https://bostonbib.com/wp-content/uploads/2024/05/Modern-science-medicine.jpg"
+                        alt="Young scientists collaborating in a modern biotech lab" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="auto">
+            <div class="section-flex">
+                <div class="text-side">
+                    <h2>7. Automate Your Lab Work</h2>
+                    <p>Use code to control robots, calculate results, make reports — save time! Automating lab work with
+                        code saves hours of tedium, letting you control robots, crunch numbers, and spit out reports—like turning
+                        your biotech
+                        bench into a smart factory.
+
+                       <br> Use Python to read qPCR data <b>(pandas loads Ct values, flags outliers: df[df['Ct'] > 35]),</b>
+                        calculate fold
+                        changes <b>(2**(-ddCt))</b>, and email PDF reports via smtplib.
+
+                        Script Arduino/Raspberry Pi for robots—pipette precise volumes or mix reagents <b>(GPIO.output(pin,
+                        HIGH)
+                        triggers pumps).</b>
+
+                        <br><b>Example:</b> ELISA automation—scan plate images with OpenCV (cv2.imread('plate.jpg')), quantify
+                        spots, plot
+                        dose-response curves in matplotlib.
+
+                        For gel electrophoresis, code bands intensity <b>(skimage.measure.regionprops),</b> normalize to
+                        ladders—done in
+                        minutes vs. manual tracing.
+
+                        <br><b>Start simple:</b> Jupyter script for your hygiene project data—clean surveys, stats, visuals—one
+                        click runs
+                        everything!</p>
+                </div>
+                <div class="image-side">
+                    <img src="https://www.lablynx.com/wp-content/uploads/2024/09/The-Future-of-Laboratory-Automation-Revolutionizing-Lab-Efficiency-and-Accuracy.jpg"
+                        alt="Automated lab equipment and robotic systems in biotechnology" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="tools">
+            <h2>8. Easy Tools to Start Today (Beginner Friendly)</h2>
+
+            <p><strong>Start with Python:</strong> It's the easiest and most used language in biotech.</p>
+
+            <ul>
+                <li><strong>Free:</strong> Google Colab (just open in your browser)</li>
+                <li><strong>Learn:</strong> YouTube "Python for Beginners" (freeCodeCamp 4-hour video)</li>
+                <li><strong>Practice:</strong> Rosalind.info – fun biology + coding puzzles</li>
+            </ul>
+
+            <p class="highlight">
+                <strong>Your first goal:</strong> Write a tiny program that counts "A" in a DNA sequence. Takes only 10
+                minutes!
+            </p>
+        </section>
+
+    </div>
+    <section id="connect">
+    <h2>Connect With Me</h2>
+
+    <p>If you want to collaborate, ask doubts, or discuss biotech + coding, feel free to connect 👇</p>
+
+    <ul>
+        <li>
+            🔗 <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/in/daruvuri-priyanka" target="_blank">
+                www.linkedin.com/in/daruvuri-priyanka
+            </a>
+        </li>
+        <li>
+            💻 <strong>GitHub:</strong>
+            <a href="https://github.com/Priyanka-0803" target="_blank">
+                github.com/Priyanka-0803
+            </a>
+        </li>
+    </ul>
+</section>
+<section id="enquiry" style="text-align:center; margin:60px 0;">
+    <h2>Have a Question?</h2>
+    <p>Want guidance in biotech, coding, or projects? Click below 👇</p>
+
+    <button onclick="window.location.href='mailto:yourmail@example.com'"
+        style="
+        background: linear-gradient(to right, #0b7285, #1e3a8a);
+        color: white;
+        border: none;
+        padding: 16px 36px;
+        font-size: 1.1em;
+        border-radius: 30px;
+        cursor: pointer;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        transition: transform 0.2s, box-shadow 0.2s;
+        ">
+        Enquiry
+    </button>
+</section>
+
+</body>
+
+</html>
